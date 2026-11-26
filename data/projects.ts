@@ -346,10 +346,10 @@ const normalizeProject = (project: PortfolioProject): Project => {
   };
 };
 
-export const heroChips: readonly string[] = ["UE5", "C++", "Gameplay Systems", "Plugins", "Multithreading", "Rendering"];
+export const heroChips: readonly string[] = ["C++", "Engine Architecture", "UE5", "Plugins", "Multithreading", "Rendering"];
 
 export const heroValueStatement =
-  "Building modular gameplay systems, plugins, and runtime features in UE5 and C++.";
+  "Building engine systems, tools, and runtime features in C++, in custom engines and Unreal Engine 5.";
 
 export const projects: Project[] = portfolio.projects
   .map(normalizeProject)
@@ -388,8 +388,9 @@ export const selectedProjects: Project[] = projects
   .filter((project) => project.slug !== featuredProject.slug);
 
 export const coreSignals: CoreSignal[] = [
-  { title: "UE5 Gameplay Systems", text: "Runtime-focused implementation." },
+  { title: "Engine Architecture", text: "Custom C++20 engine, modules, and runtime systems." },
   { title: "C++ Architecture", text: "Modular ownership and extensibility." },
+  { title: "UE5 Systems", text: "Runtime-focused implementation." },
   { title: "Plugins and Tooling", text: "Reusable editor and runtime modules." },
   { title: "Multithreading", text: "Async work for heavy world logic." },
   { title: "Rendering Fundamentals", text: "Engine and OpenGL rendering experiments." }

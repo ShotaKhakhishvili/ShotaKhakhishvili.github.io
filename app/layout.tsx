@@ -15,9 +15,9 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 const siteUrl = "https://shotakhakhishvili.github.io";
-const siteTitle = "Shota Khakhishvili | UE5 C++ Gameplay / Systems Programmer";
+const siteTitle = "Shota Khakhishvili | C++ Engine & Systems Programmer";
 const siteDescription =
-  "UE5 C++ gameplay and systems programmer portfolio featuring runtime architecture, plugin tooling, rendering experiments, and playable prototypes.";
+  "C++ engine and systems programmer portfolio: a custom modular C++20 engine, Unreal Engine 5 systems and plugins, tooling, and playable prototypes.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
