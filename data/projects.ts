@@ -349,7 +349,7 @@ const normalizeProject = (project: PortfolioProject): Project => {
 export const heroChips: readonly string[] = ["C++", "Engine Architecture", "UE5", "Plugins", "Multithreading", "Rendering"];
 
 export const heroValueStatement =
-  "Building engine systems, tools, and runtime features in C++, in custom engines and Unreal Engine 5.";
+  "Building gameplay systems, engine features, and tools in C++, in Unreal Engine 5 and custom engines.";
 
 export const projects: Project[] = portfolio.projects
   .map(normalizeProject)
@@ -390,7 +390,7 @@ export const selectedProjects: Project[] = projects
 export const coreSignals: CoreSignal[] = [
   { title: "Engine Architecture", text: "Custom C++20 engine, modules, and runtime systems." },
   { title: "C++ Architecture", text: "Modular ownership and extensibility." },
-  { title: "UE5 Systems", text: "Runtime-focused implementation." },
+  { title: "UE5 Gameplay Systems", text: "Runtime-focused implementation." },
   { title: "Plugins and Tooling", text: "Reusable editor and runtime modules." },
   { title: "Multithreading", text: "Async work for heavy world logic." },
   { title: "Rendering Fundamentals", text: "Engine and OpenGL rendering experiments." }

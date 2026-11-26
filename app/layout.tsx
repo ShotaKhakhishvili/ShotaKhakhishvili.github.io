@@ -15,9 +15,9 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 const siteUrl = "https://shotakhakhishvili.github.io";
-const siteTitle = "Shota Khakhishvili | C++ Engine & Systems Programmer";
+const siteTitle = "Shota Khakhishvili | C++ Gameplay & Engine Programmer";
 const siteDescription =
-  "C++ engine and systems programmer portfolio: a custom modular C++20 engine, Unreal Engine 5 systems and plugins, tooling, and playable prototypes.";
+  "C++ gameplay and engine programmer portfolio: Unreal Engine 5 gameplay systems and plugins, a custom modular C++20 engine, tooling, and playable prototypes.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
